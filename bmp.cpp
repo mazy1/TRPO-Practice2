@@ -5,11 +5,10 @@
 #include "bmp.h"
 
 #include <algorithm>
-#include <array>
-#include <limits>
 #include <memory>
 #include <stdexcept>
 #include <unordered_map>
+#include <utility>
 
 namespace {
 template<class T>
